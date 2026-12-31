@@ -17,3 +17,4 @@ console.log(isLearningJS);
 
 let name ="Abdullah";
 console.log("My name is " + name);
+//End of variables practice
