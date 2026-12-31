@@ -1,9 +1,9 @@
 //What is variable and How to work?
 //Let example
-let a ="Abdullah";
-console.log(a);
-a =123;
-console.log(a);
+let name1 ="Abdullah";
+console.log(name1);
+name1 =123;
+console.log(name1);
 
 // Const Example 
 const birthYear = 2004;
@@ -32,9 +32,9 @@ console.log(isEmpty);
 console.log(typeof isEmpty);
 
 //Undefined 
-let abc;
-console.log(abc);
-console.log(typeof abc);
+let x;
+console.log(x);
+console.log(typeof x);
 
 //Bigint
 let bigIntValue =1234567891;
