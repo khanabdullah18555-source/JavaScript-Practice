@@ -2,8 +2,8 @@ Welcome to my JavaScript practice repository! Here, I document my daily coding e
 
 ## 📚 Topics Covered
 - [x] Variables (let, const) & Basic Data Types
-- [ ] Operators & Conditionals (if-else, switch)
-- [ ] Heap memory and stack memory
+- [x] Operators & Conditionals (if-else, switch)
+- [x] Heap memory and stack memory
 - [ ] Loops (for, for-in, for-of, while, do-while)
 - [ ] Functions & Scope
 - [ ] Arrays & Objects
